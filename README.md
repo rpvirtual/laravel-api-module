@@ -28,6 +28,7 @@ Ideal para proyectos orientados 100% a **APIs REST modulares**.
 
 ```bash
 composer require rpvirtual/laravel-api-module
+```
 
 Laravel detectará automáticamente el `ServiceProvider` mediante **Package Discovery**.
 
@@ -37,7 +38,7 @@ Si deseas registrarlo manualmente, agrégalo en `config/app.php`:
 'providers' => [
     Rpvirtual\LaravelApiModule\LaravelApiModuleServiceProvider::class,
 ],
-
+```
 
 ## ⚙️ Inicializar el paquete
 
@@ -45,7 +46,7 @@ Antes de crear cualquier módulo, ejecuta:
 
 ```bash
 php artisan moduleapi:install
-
+```
 Este comando:
 
 - Crea la carpeta `Modules/` en la raíz del proyecto  
@@ -74,7 +75,7 @@ php artisan moduleapi:make NombreModulo --resource
 ## 📂 Estructura de un módulo
 
 Ejemplo para un módulo `User` con CRUD completo:
-
+```bash
 Modules/
 └── User/
     ├── app/
@@ -95,7 +96,7 @@ Modules/
 
 
 ---
-
+```
 ## 📝 Comandos disponibles
 
 | Comando                                                                 | Descripción                                                                 |
