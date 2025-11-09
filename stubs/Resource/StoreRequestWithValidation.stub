@@ -1,0 +1,27 @@
+<?php
+
+namespace Modules\{{module}}\App\Http\Requests;
+
+use Illuminate\Foundation\Http\FormRequest;
+
+class Store{{module}}Request extends FormRequest
+{
+    public function authorize(): bool
+    {
+        return true;
+    }
+
+    public function rules(): array
+    {
+        return [
+            // TODO: agregar validaciones
+        ];
+    }
+
+    public function messages(): array
+    {
+        return [
+            // TODO: mensajes personalizados (opcional)
+        ];
+    }
+}

@@ -1,0 +1,18 @@
+<?php
+
+namespace {{namespace}}\App\Providers;
+
+use Illuminate\Support\ServiceProvider;
+
+class {{class}}ServiceProvider extends ServiceProvider
+{
+    public function register(): void
+    {
+        // Registra bindings, singletons, interfaces, etc.
+    }
+
+    public function boot(): void
+    {
+        // Registra observers, events, policies, etc.
+    }
+}

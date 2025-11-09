@@ -1,0 +1,35 @@
+<?php
+
+namespace {{namespaceService}};
+
+use Modules\{{module}}\Models\{{model}};
+
+class {{service}}
+{
+    public function all()
+    {
+        return {{model}}::all();
+    }
+
+    public function store(array $data)
+    {
+        return {{model}}::create($data);
+    }
+
+    public function find($id)
+    {
+        return {{model}}::findOrFail($id);
+    }
+
+    public function update($id, array $data)
+    {
+        $model = {{model}}::findOrFail($id);
+        $model->update($data);
+        return $model;
+    }
+
+    public function delete($id)
+    {
+        return {{model}}::destroy($id);
+    }
+}

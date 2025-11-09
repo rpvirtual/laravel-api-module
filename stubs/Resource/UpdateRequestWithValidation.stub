@@ -1,0 +1,27 @@
+<?php
+
+namespace Modules\{{module}}\App\Http\Requests;
+
+use Illuminate\Foundation\Http\FormRequest;
+
+class Update{{module}}Request extends FormRequest
+{
+    public function authorize(): bool
+    {
+        return true;
+    }
+
+    public function rules(): array
+    {
+        return [
+            // TODO: agregar validaciones de actualización
+        ];
+    }
+
+    public function messages(): array
+    {
+        return [
+            // TODO: mensajes personalizados (opcional)
+        ];
+    }
+}

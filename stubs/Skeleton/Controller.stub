@@ -1,0 +1,10 @@
+<?php
+
+namespace Modules\{{module}}\app\Http\Controllers;
+
+use App\Http\Controllers\Controller;
+
+class {{module}}Controller extends Controller
+{
+    //
+}

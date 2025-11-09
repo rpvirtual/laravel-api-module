@@ -1,0 +1,10 @@
+<?php
+
+namespace {{ namespace }}\app\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class {{ class }} extends Model
+{
+    //
+}

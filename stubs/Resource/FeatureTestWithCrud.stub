@@ -1,0 +1,39 @@
+<?php
+
+use Illuminate\Foundation\Testing\RefreshDatabase;
+use Tests\TestCase;
+
+class {{module}}FeatureTest extends TestCase
+{
+    use RefreshDatabase;
+
+    public function test_index_endpoint_is_accessible()
+    {
+        $response = $this->getJson('/api/{{lowerModule}}s');
+        $response->assertStatus(200);
+    }
+
+    public function test_store_endpoint_is_accessible()
+    {
+        $response = $this->postJson('/api/{{lowerModule}}s', []);
+        $response->assertStatus(200)->or($response->assertStatus(201));
+    }
+
+    public function test_show_endpoint_is_accessible()
+    {
+        $response = $this->getJson('/api/{{lowerModule}}s/1');
+        $response->assertStatus(200);
+    }
+
+    public function test_update_endpoint_is_accessible()
+    {
+        $response = $this->putJson('/api/{{lowerModule}}s/1', []);
+        $response->assertStatus(200);
+    }
+
+    public function test_delete_endpoint_is_accessible()
+    {
+        $response = $this->deleteJson('/api/{{lowerModule}}s/1');
+        $response->assertStatus(200);
+    }
+}

@@ -1,0 +1,13 @@
+<?php
+
+namespace {{namespace}};
+
+use {{modelNamespace}};
+
+class {{class}}
+{
+    public function created({{model}} $model): void
+    {
+        //
+    }
+}

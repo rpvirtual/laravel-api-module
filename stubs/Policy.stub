@@ -1,0 +1,29 @@
+<?php
+
+namespace {{namespace}};
+
+use App\Models\User;
+use {{modelNamespace}};
+
+class {{class}}
+{
+    public function view(User $user, {{model}} $model): bool
+    {
+        //
+    }
+
+    public function create(User $user): bool
+    {
+        //
+    }
+
+    public function update(User $user, {{model}} $model): bool
+    {
+        //
+    }
+
+    public function delete(User $user, {{model}} $model): bool
+    {
+        //
+    }
+}

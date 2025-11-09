@@ -1,0 +1,42 @@
+{
+    "name": "rpvirtual/laravel-api-module",
+    "description": "Generador de módulos API para Laravel (CRUD, servicios, providers, migraciones y más).",
+    "keywords": [
+        "laravel",
+        "api",
+        "module",
+        "crud",
+        "package",
+        "generator"
+    ],
+    "type": "laravel-package",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "RpVirtual",
+            "email": "contacto@rpvirtual.com"
+        }
+    ],
+    "config": {
+        "platform-check": false,
+        "sort-packages": true
+    },
+    "require": {
+        "php": "^8.0",
+        "laravel/framework": "^9.0|^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Rpvirtual\\LaravelApiModule\\": "src/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Rpvirtual\\LaravelApiModule\\LaravelApiModuleServiceProvider"
+            ]
+        }
+    }
+}

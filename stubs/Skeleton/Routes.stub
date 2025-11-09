@@ -1,0 +1,6 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+use {{namespace}}\app\Http\Controllers\{{controller}};
+
+Route::apiResource('{{route}}', {{controller}}::class);
