@@ -2,7 +2,7 @@
 
 namespace {{namespaceService}};
 
-use Modules\{{module}}\Models\{{model}};
+use {{namespace}}\App\Models\{{model}};
 
 class {{service}}
 {

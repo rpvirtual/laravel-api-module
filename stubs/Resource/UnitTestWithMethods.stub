@@ -1,13 +1,13 @@
 <?php
 
 use PHPUnit\Framework\TestCase;
-use Modules\{{module}}\Services\{{module}}Service;
+use {{namespaceService}}\{{service}};
 
-class {{module}}ServiceTest extends TestCase
+class {{service}}Test extends TestCase
 {
     public function test_example()
     {
-        $service = new {{module}}Service();
+        $service = new {{service}}();
         $this->assertTrue(true);
     }
 }
