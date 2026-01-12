@@ -3,7 +3,7 @@
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
-class {{module}}FeatureTest extends TestCase
+class {{module}}ControllerTest extends TestCase
 {
     use RefreshDatabase;
 
